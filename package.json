@@ -1,5 +1,5 @@
 { "name": "eslint-pretty-pmb",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "Helps me invoke eslint with eslint-formatter-pretty.",
   "keywords": [ "eslint", "pretty" ],
 
@@ -22,12 +22,12 @@
 
   "dependencies": {
     "eslint-formatter-pretty": "^4.0.0",
-    "find-eslint-cli-bin-js-pmb": "^0.1.2"
+    "find-eslint-cli-bin-js-pmb": "^0.1.3"
   },
   "devDependencies": {
-    "eslint-config-nodejs-pmb": "^0.3.6",
+    "eslint-config-nodejs-pmb": "^0.3.22",
     "eslint-plugin-json-light-pmb": "^1.0.7",
-    "eslint-plugin-n": "^17.16.2"
+    "eslint-plugin-n": "^18.6.0"
   },
   "peerDependencies": { "eslint": "^8.57.1" },
 
