@@ -18,6 +18,7 @@ const { argv } = process;
 }());
 
 const scanExts = [
+  '.cjs',
   '.js',
   '.jsm',
   '.json',
